@@ -1,0 +1,47 @@
+{
+  "levels": { "green": 0, "amber": 1, "red": 2 },
+  "problems": [
+    { "id": "fever", "label": "problemFever", "icon": "🌡️", "questions": [
+      { "id": "feverFits", "flag": "red-flag", "severity": "red", "icon": "⚠️" },
+      { "id": "feverNeck", "flag": "red-flag", "severity": "red", "icon": "🤕" },
+      { "id": "feverDays", "flag": "amber-flag", "severity": "amber", "icon": "📅" },
+      { "id": "feverRash", "flag": "amber-flag", "severity": "amber", "icon": "🔴" },
+      { "id": "feverDrink", "flag": "home-care", "severity": "green", "no_severity": "amber", "icon": "🥛" }
+    ]},
+    { "id": "cough", "label": "problemCough", "icon": "😷", "questions": [
+      { "id": "coughBreath", "flag": "red-flag", "severity": "red", "icon": "🫁" },
+      { "id": "coughBlue", "flag": "red-flag", "severity": "red", "icon": "💙" },
+      { "id": "coughWeeks", "flag": "amber-flag", "severity": "amber", "icon": "📅" },
+      { "id": "coughBlood", "flag": "amber-flag", "severity": "amber", "icon": "🩸" },
+      { "id": "coughFever", "flag": "amber-flag", "severity": "amber", "icon": "🌡️" }
+    ]},
+    { "id": "stomach", "label": "problemStomach", "icon": "💧", "questions": [
+      { "id": "stomachBlood", "flag": "red-flag", "severity": "red", "icon": "🩸" },
+      { "id": "stomachDrink", "flag": "red-flag", "severity": "red", "icon": "🥛" },
+      { "id": "stomachDry", "flag": "red-flag", "severity": "red", "icon": "⚠️" },
+      { "id": "stomachMany", "flag": "amber-flag", "severity": "amber", "icon": "🔢" },
+      { "id": "stomachDays", "flag": "amber-flag", "severity": "amber", "icon": "📅" }
+    ]},
+    { "id": "injury", "label": "problemInjury", "icon": "🩹", "questions": [
+      { "id": "injuryBleed", "flag": "red-flag", "severity": "red", "icon": "🩸" },
+      { "id": "injuryHead", "flag": "red-flag", "severity": "red", "icon": "🤕" },
+      { "id": "injuryBone", "flag": "red-flag", "severity": "red", "icon": "🦴" },
+      { "id": "injuryWound", "flag": "amber-flag", "severity": "amber", "icon": "🩹" },
+      { "id": "injuryTetanus", "flag": "amber-flag", "severity": "amber", "icon": "💉" }
+    ]},
+    { "id": "pregnancy", "label": "problemPregnancy", "icon": "🤰", "questions": [
+      { "id": "pregBleed", "flag": "red-flag", "severity": "red", "icon": "🩸" },
+      { "id": "pregHead", "flag": "red-flag", "severity": "red", "icon": "🤕" },
+      { "id": "pregFits", "flag": "red-flag", "severity": "red", "icon": "⚠️" },
+      { "id": "pregBabyMove", "flag": "red-flag", "severity": "red", "icon": "👶" },
+      { "id": "pregOther", "flag": "amber-flag", "severity": "amber", "icon": "🌡️" }
+    ]},
+    { "id": "child", "label": "problemChild", "icon": "🧒", "questions": [
+      { "id": "childDrink", "flag": "red-flag", "severity": "red", "icon": "🥛" },
+      { "id": "childFitsBreath", "flag": "red-flag", "severity": "red", "icon": "🫁" },
+      { "id": "childYoungFever", "flag": "red-flag", "severity": "red", "icon": "🌡️" },
+      { "id": "childFeverDays", "flag": "amber-flag", "severity": "amber", "icon": "📅" },
+      { "id": "childStomach", "flag": "amber-flag", "severity": "amber", "icon": "💧" }
+    ]}
+  ]
+}

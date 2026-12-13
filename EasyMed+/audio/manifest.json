@@ -1,0 +1,445 @@
+{
+  "files": [
+    {
+      "key": "guide_firstAid_0",
+      "lang": "kn",
+      "path": "audio/kn/guide_firstAid_0.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_firstAid_1",
+      "lang": "kn",
+      "path": "audio/kn/guide_firstAid_1.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_firstAid_2",
+      "lang": "kn",
+      "path": "audio/kn/guide_firstAid_2.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_firstAid_3",
+      "lang": "kn",
+      "path": "audio/kn/guide_firstAid_3.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_firstAid_4",
+      "lang": "kn",
+      "path": "audio/kn/guide_firstAid_4.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_hygiene_0",
+      "lang": "kn",
+      "path": "audio/kn/guide_hygiene_0.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_maternal_0",
+      "lang": "kn",
+      "path": "audio/kn/guide_maternal_0.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_maternal_1",
+      "lang": "kn",
+      "path": "audio/kn/guide_maternal_1.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_maternal_2",
+      "lang": "kn",
+      "path": "audio/kn/guide_maternal_2.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_seasonal_0",
+      "lang": "kn",
+      "path": "audio/kn/guide_seasonal_0.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_seasonal_1",
+      "lang": "kn",
+      "path": "audio/kn/guide_seasonal_1.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_seasonal_2",
+      "lang": "kn",
+      "path": "audio/kn/guide_seasonal_2.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "guide_vaccination_0",
+      "lang": "kn",
+      "path": "audio/kn/guide_vaccination_0.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "sms_help_intro",
+      "lang": "kn",
+      "path": "audio/kn/sms_help_intro.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "sos_instructions",
+      "lang": "kn",
+      "path": "audio/kn/sos_instructions.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_child_childDrink",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_child_childDrink.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_child_childFeverDays",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_child_childFeverDays.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_child_childFitsBreath",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_child_childFitsBreath.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_child_childStomach",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_child_childStomach.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_child_childYoungFever",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_child_childYoungFever.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_cough_coughBlood",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_cough_coughBlood.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_cough_coughBlue",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_cough_coughBlue.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_cough_coughBreath",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_cough_coughBreath.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_cough_coughFever",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_cough_coughFever.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_cough_coughWeeks",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_cough_coughWeeks.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_fever_feverDays",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_fever_feverDays.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_fever_feverDrink",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_fever_feverDrink.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_fever_feverFits",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_fever_feverFits.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_fever_feverNeck",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_fever_feverNeck.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_fever_feverRash",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_fever_feverRash.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_injury_injuryBleed",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_injury_injuryBleed.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_injury_injuryBone",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_injury_injuryBone.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_injury_injuryHead",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_injury_injuryHead.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_injury_injuryTetanus",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_injury_injuryTetanus.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_injury_injuryWound",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_injury_injuryWound.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_pregnancy_pregBabyMove",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_pregnancy_pregBabyMove.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_pregnancy_pregBleed",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_pregnancy_pregBleed.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_pregnancy_pregFits",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_pregnancy_pregFits.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_pregnancy_pregHead",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_pregnancy_pregHead.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_pregnancy_pregOther",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_pregnancy_pregOther.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_stomach_stomachBlood",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_stomach_stomachBlood.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_stomach_stomachDays",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_stomach_stomachDays.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_stomach_stomachDrink",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_stomach_stomachDrink.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_stomach_stomachDry",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_stomach_stomachDry.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_question_stomach_stomachMany",
+      "lang": "kn",
+      "path": "audio/kn/symptom_question_stomach_stomachMany.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_child_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_child_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_child_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_child_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_child_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_child_red.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_cough_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_cough_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_cough_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_cough_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_cough_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_cough_red.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_fever_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_fever_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_fever_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_fever_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_fever_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_fever_red.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_injury_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_injury_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_injury_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_injury_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_injury_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_injury_red.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_pregnancy_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_pregnancy_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_pregnancy_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_pregnancy_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_pregnancy_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_pregnancy_red.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_stomach_amber",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_stomach_amber.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_stomach_green",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_stomach_green.mp3",
+      "part": 1,
+      "duration": null
+    },
+    {
+      "key": "symptom_result_stomach_red",
+      "lang": "kn",
+      "path": "audio/kn/symptom_result_stomach_red.mp3",
+      "part": 1,
+      "duration": null
+    }
+  ]
+}

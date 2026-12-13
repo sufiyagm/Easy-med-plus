@@ -1,0 +1,1005 @@
+{
+  "districts": [
+    {
+      "id": "bagalkote",
+      "name_en": "Bagalkote",
+      "name_kn": "ಬಾಗಲಕೋಟೆ"
+    },
+    {
+      "id": "ballari",
+      "name_en": "Ballari",
+      "name_kn": "ಬಳ್ಳಾರಿ"
+    },
+    {
+      "id": "belagavi",
+      "name_en": "Belagavi",
+      "name_kn": "ಬೆಳಗಾವಿ"
+    },
+    {
+      "id": "bengaluru_rural",
+      "name_en": "Bengaluru Rural",
+      "name_kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ"
+    },
+    {
+      "id": "bengaluru_urban",
+      "name_en": "Bengaluru Urban",
+      "name_kn": "ಬೆಂಗಳೂರು ನಗರ"
+    },
+    {
+      "id": "bidar",
+      "name_en": "Bidar",
+      "name_kn": "ಬೀದರ್"
+    },
+    {
+      "id": "chamarajanagar",
+      "name_en": "Chamarajanagar",
+      "name_kn": "ಚಾಮರಾಜನಗರ"
+    },
+    {
+      "id": "chikkaballapura",
+      "name_en": "Chikkaballapura",
+      "name_kn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ"
+    },
+    {
+      "id": "chikkamagaluru",
+      "name_en": "Chikkamagaluru",
+      "name_kn": "ಚಿಕ್ಕಮಗಳೂರು"
+    },
+    {
+      "id": "chitradurga",
+      "name_en": "Chitradurga",
+      "name_kn": "ಚಿತ್ರದುರ್ಗ"
+    },
+    {
+      "id": "dakshina_kannada",
+      "name_en": "Dakshina Kannada",
+      "name_kn": "ದಕ್ಷಿಣ ಕನ್ನಡ"
+    },
+    {
+      "id": "davanagere",
+      "name_en": "Davanagere",
+      "name_kn": "ದಾವಣಗೆರೆ"
+    },
+    {
+      "id": "dharwad",
+      "name_en": "Dharwad",
+      "name_kn": "ಧಾರವಾಡ"
+    },
+    {
+      "id": "gadag",
+      "name_en": "Gadag",
+      "name_kn": "ಗದಗ"
+    },
+    {
+      "id": "hassan",
+      "name_en": "Hassan",
+      "name_kn": "ಹಾಸನ"
+    },
+    {
+      "id": "haveri",
+      "name_en": "Haveri",
+      "name_kn": "ಹಾವೇರಿ"
+    },
+    {
+      "id": "kalaburagi",
+      "name_en": "Kalaburagi",
+      "name_kn": "ಕಲಬುರಗಿ"
+    },
+    {
+      "id": "kodagu",
+      "name_en": "Kodagu",
+      "name_kn": "ಕೊಡಗು"
+    },
+    {
+      "id": "kolar",
+      "name_en": "Kolar",
+      "name_kn": "ಕೋಲಾರ"
+    },
+    {
+      "id": "koppal",
+      "name_en": "Koppal",
+      "name_kn": "ಕೊಪ್ಪಳ"
+    },
+    {
+      "id": "mandya",
+      "name_en": "Mandya",
+      "name_kn": "ಮಂಡ್ಯ"
+    },
+    {
+      "id": "mysuru",
+      "name_en": "Mysuru",
+      "name_kn": "ಮೈಸೂರು"
+    },
+    {
+      "id": "raichur",
+      "name_en": "Raichur",
+      "name_kn": "ರಾಯಚೂರು"
+    },
+    {
+      "id": "ramanagara",
+      "name_en": "Ramanagara",
+      "name_kn": "ರಾಮನಗರ"
+    },
+    {
+      "id": "shivamogga",
+      "name_en": "Shivamogga",
+      "name_kn": "ಶಿವಮೊಗ್ಗ"
+    },
+    {
+      "id": "tumakuru",
+      "name_en": "Tumakuru",
+      "name_kn": "ತುಮಕೂರು"
+    },
+    {
+      "id": "udupi",
+      "name_en": "Udupi",
+      "name_kn": "ಉಡುಪಿ"
+    },
+    {
+      "id": "uttara_kannada",
+      "name_en": "Uttara Kannada",
+      "name_kn": "ಉತ್ತರ ಕನ್ನಡ"
+    },
+    {
+      "id": "vijayanagara",
+      "name_en": "Vijayanagara",
+      "name_kn": "ವಿಜಯನಗರ"
+    },
+    {
+      "id": "vijayapura",
+      "name_en": "Vijayapura",
+      "name_kn": "ವಿಜಯಪುರ"
+    },
+    {
+      "id": "yadgir",
+      "name_en": "Yadgir",
+      "name_kn": "ಯಾದಗಿರಿ"
+    }
+  ],
+  "required_facility_templates": [
+    {
+      "id_suffix": "dh",
+      "type": "district_hospital",
+      "name_en": "District Hospital",
+      "name_kn": "ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "hours": "officialInfoPending",
+      "free": true
+    },
+    {
+      "id_suffix": "dho",
+      "type": "health_office",
+      "name_en": "District Health Office",
+      "name_kn": "ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "hours": "officialInfoPending",
+      "free": true
+    }
+  ],
+  "facilities": [
+    {
+      "id": "bagalkote-dh",
+      "district": "bagalkote",
+      "name_en": "Bagalkote District Hospital",
+      "name_kn": "ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Bagalkote",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bagalkote-dho",
+      "district": "bagalkote",
+      "name_en": "Bagalkote District Health Office",
+      "name_kn": "ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Bagalkote",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "ballari-dh",
+      "district": "ballari",
+      "name_en": "Ballari District Hospital",
+      "name_kn": "ಬಳ್ಳಾರಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Ballari",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "ballari-dho",
+      "district": "ballari",
+      "name_en": "Ballari District Health Office",
+      "name_kn": "ಬಳ್ಳಾರಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Ballari",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "belagavi-dh",
+      "district": "belagavi",
+      "name_en": "Belagavi District Hospital",
+      "name_kn": "ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Belagavi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "belagavi-dho",
+      "district": "belagavi",
+      "name_en": "Belagavi District Health Office",
+      "name_kn": "ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Belagavi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bengaluru_rural-dh",
+      "district": "bengaluru_rural",
+      "name_en": "Bengaluru Rural District Hospital",
+      "name_kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Bengaluru Rural",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bengaluru_rural-dho",
+      "district": "bengaluru_rural",
+      "name_en": "Bengaluru Rural District Health Office",
+      "name_kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Bengaluru Rural",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bengaluru_urban-dh",
+      "district": "bengaluru_urban",
+      "name_en": "Bengaluru Urban District Hospital",
+      "name_kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Bengaluru Urban",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bengaluru_urban-dho",
+      "district": "bengaluru_urban",
+      "name_en": "Bengaluru Urban District Health Office",
+      "name_kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Bengaluru Urban",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bidar-dh",
+      "district": "bidar",
+      "name_en": "Bidar District Hospital",
+      "name_kn": "ಬೀದರ್ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Bidar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "bidar-dho",
+      "district": "bidar",
+      "name_en": "Bidar District Health Office",
+      "name_kn": "ಬೀದರ್ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Bidar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chamarajanagar-dh",
+      "district": "chamarajanagar",
+      "name_en": "Chamarajanagar District Hospital",
+      "name_kn": "ಚಾಮರಾಜನಗರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Chamarajanagar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chamarajanagar-dho",
+      "district": "chamarajanagar",
+      "name_en": "Chamarajanagar District Health Office",
+      "name_kn": "ಚಾಮರಾಜನಗರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Chamarajanagar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chikkaballapura-dh",
+      "district": "chikkaballapura",
+      "name_en": "Chikkaballapura District Hospital",
+      "name_kn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Chikkaballapura",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chikkaballapura-dho",
+      "district": "chikkaballapura",
+      "name_en": "Chikkaballapura District Health Office",
+      "name_kn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Chikkaballapura",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chikkamagaluru-dh",
+      "district": "chikkamagaluru",
+      "name_en": "Chikkamagaluru District Hospital",
+      "name_kn": "ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Chikkamagaluru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chikkamagaluru-dho",
+      "district": "chikkamagaluru",
+      "name_en": "Chikkamagaluru District Health Office",
+      "name_kn": "ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Chikkamagaluru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chitradurga-dh",
+      "district": "chitradurga",
+      "name_en": "Chitradurga District Hospital",
+      "name_kn": "ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Chitradurga",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "chitradurga-dho",
+      "district": "chitradurga",
+      "name_en": "Chitradurga District Health Office",
+      "name_kn": "ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Chitradurga",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "dakshina-kannada-dh",
+      "district": "dakshina_kannada",
+      "name_en": "Dakshina Kannada District Hospital",
+      "name_kn": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Dakshina Kannada",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "dakshina-kannada-dho",
+      "district": "dakshina_kannada",
+      "name_en": "Dakshina Kannada District Health Office",
+      "name_kn": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Dakshina Kannada",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "davanagere-dh",
+      "district": "davanagere",
+      "name_en": "Davanagere District Hospital",
+      "name_kn": "ದಾವಣಗೆರೆ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Davanagere",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "davanagere-dho",
+      "district": "davanagere",
+      "name_en": "Davanagere District Health Office",
+      "name_kn": "ದಾವಣಗೆರೆ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Davanagere",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "dharwad-dh",
+      "district": "dharwad",
+      "name_en": "Dharwad District Hospital",
+      "name_kn": "ಧಾರವಾಡ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Dharwad",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "dharwad-dho",
+      "district": "dharwad",
+      "name_en": "Dharwad District Health Office",
+      "name_kn": "ಧಾರವಾಡ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Dharwad",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "gadag-dh",
+      "district": "gadag",
+      "name_en": "Gadag District Hospital",
+      "name_kn": "ಗದಗ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Gadag",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "gadag-dho",
+      "district": "gadag",
+      "name_en": "Gadag District Health Office",
+      "name_kn": "ಗದಗ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Gadag",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "hassan-dh",
+      "district": "hassan",
+      "name_en": "Hassan District Hospital",
+      "name_kn": "ಹಾಸನ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Hassan",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "hassan-dho",
+      "district": "hassan",
+      "name_en": "Hassan District Health Office",
+      "name_kn": "ಹಾಸನ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Hassan",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "haveri-dh",
+      "district": "haveri",
+      "name_en": "Haveri District Hospital",
+      "name_kn": "ಹಾವೇರಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Haveri",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "haveri-dho",
+      "district": "haveri",
+      "name_en": "Haveri District Health Office",
+      "name_kn": "ಹಾವೇರಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Haveri",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kalaburagi-dh",
+      "district": "kalaburagi",
+      "name_en": "Kalaburagi District Hospital",
+      "name_kn": "ಕಲಬುರಗಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Kalaburagi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kalaburagi-dho",
+      "district": "kalaburagi",
+      "name_en": "Kalaburagi District Health Office",
+      "name_kn": "ಕಲಬುರಗಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Kalaburagi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kodagu-dh",
+      "district": "kodagu",
+      "name_en": "Kodagu District Hospital",
+      "name_kn": "ಕೊಡಗು ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Kodagu",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kodagu-dho",
+      "district": "kodagu",
+      "name_en": "Kodagu District Health Office",
+      "name_kn": "ಕೊಡಗು ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Kodagu",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kolar-dh",
+      "district": "kolar",
+      "name_en": "Kolar District Hospital",
+      "name_kn": "ಕೋಲಾರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Kolar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "kolar-dho",
+      "district": "kolar",
+      "name_en": "Kolar District Health Office",
+      "name_kn": "ಕೋಲಾರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Kolar",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "koppal-dh",
+      "district": "koppal",
+      "name_en": "Koppal District Hospital",
+      "name_kn": "ಕೊಪ್ಪಳ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Koppal",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "koppal-dho",
+      "district": "koppal",
+      "name_en": "Koppal District Health Office",
+      "name_kn": "ಕೊಪ್ಪಳ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Koppal",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "mandya-dh",
+      "district": "mandya",
+      "name_en": "Mandya District Hospital",
+      "name_kn": "ಮಂಡ್ಯ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Mandya",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "mandya-dho",
+      "district": "mandya",
+      "name_en": "Mandya District Health Office",
+      "name_kn": "ಮಂಡ್ಯ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Mandya",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "mysuru-dh",
+      "district": "mysuru",
+      "name_en": "Mysuru District Hospital",
+      "name_kn": "ಮೈಸೂರು ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Mysuru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "mysuru-dho",
+      "district": "mysuru",
+      "name_en": "Mysuru District Health Office",
+      "name_kn": "ಮೈಸೂರು ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Mysuru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "raichur-dh",
+      "district": "raichur",
+      "name_en": "Raichur District Hospital",
+      "name_kn": "ರಾಯಚೂರು ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Raichur",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "raichur-dho",
+      "district": "raichur",
+      "name_en": "Raichur District Health Office",
+      "name_kn": "ರಾಯಚೂರು ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Raichur",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "ramanagara-dh",
+      "district": "ramanagara",
+      "name_en": "Ramanagara District Hospital",
+      "name_kn": "ರಾಮನಗರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Ramanagara",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "ramanagara-dho",
+      "district": "ramanagara",
+      "name_en": "Ramanagara District Health Office",
+      "name_kn": "ರಾಮನಗರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Ramanagara",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "shivamogga-dh",
+      "district": "shivamogga",
+      "name_en": "Shivamogga District Hospital",
+      "name_kn": "ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Shivamogga",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "shivamogga-dho",
+      "district": "shivamogga",
+      "name_en": "Shivamogga District Health Office",
+      "name_kn": "ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Shivamogga",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "tumakuru-dh",
+      "district": "tumakuru",
+      "name_en": "Tumakuru District Hospital",
+      "name_kn": "ತುಮಕೂರು ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Tumakuru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "tumakuru-dho",
+      "district": "tumakuru",
+      "name_en": "Tumakuru District Health Office",
+      "name_kn": "ತುಮಕೂರು ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Tumakuru",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "udupi-dh",
+      "district": "udupi",
+      "name_en": "Udupi District Hospital",
+      "name_kn": "ಉಡುಪಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Udupi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "udupi-dho",
+      "district": "udupi",
+      "name_en": "Udupi District Health Office",
+      "name_kn": "ಉಡುಪಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Udupi",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "uttara-kannada-dh",
+      "district": "uttara_kannada",
+      "name_en": "Uttara Kannada District Hospital",
+      "name_kn": "ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Uttara Kannada",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "uttara-kannada-dho",
+      "district": "uttara_kannada",
+      "name_en": "Uttara Kannada District Health Office",
+      "name_kn": "ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Uttara Kannada",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "vijayanagara-dh",
+      "district": "vijayanagara",
+      "name_en": "Vijayanagara District Hospital",
+      "name_kn": "ವಿಜಯನಗರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Vijayanagara",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "vijayanagara-dho",
+      "district": "vijayanagara",
+      "name_en": "Vijayanagara District Health Office",
+      "name_kn": "ವಿಜಯನಗರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Vijayanagara",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "vijayapura-dh",
+      "district": "vijayapura",
+      "name_en": "Vijayapura District Hospital",
+      "name_kn": "ವಿಜಯಪುರ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Vijayapura",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "vijayapura-dho",
+      "district": "vijayapura",
+      "name_en": "Vijayapura District Health Office",
+      "name_kn": "ವಿಜಯಪುರ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Vijayapura",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "yadgir-dh",
+      "district": "yadgir",
+      "name_en": "Yadgir District Hospital",
+      "name_kn": "ಯಾದಗಿರಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+      "type": "district_hospital",
+      "taluk": "Yadgir",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    },
+    {
+      "id": "yadgir-dho",
+      "district": "yadgir",
+      "name_en": "Yadgir District Health Office",
+      "name_kn": "ಯಾದಗಿರಿ ಜಿಲ್ಲಾ ಆರೋಗ್ಯ ಕಚೇರಿ",
+      "type": "health_office",
+      "taluk": "Yadgir",
+      "phone": null,
+      "hours": "Needs official verification",
+      "free": true,
+      "source": "Needs official verification",
+      "last_verified": null
+    }
+  ],
+  "helplines": [
+    {
+      "id": "ambulance-108",
+      "name_en": "Ambulance",
+      "name_kn": "ಆಂಬುಲೆನ್ಸ್",
+      "phone": "108"
+    },
+    {
+      "id": "emergency-112",
+      "name_en": "Emergency",
+      "name_kn": "ತುರ್ತು ಸಹಾಯ",
+      "phone": "112"
+    },
+    {
+      "id": "health-104",
+      "name_en": "Health helpline",
+      "name_kn": "ಆರೋಗ್ಯ ಸಹಾಯ",
+      "phone": "104"
+    }
+  ]
+}
